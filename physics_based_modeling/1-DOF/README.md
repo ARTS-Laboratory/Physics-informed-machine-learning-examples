@@ -1,5 +1,5 @@
-# Simulink
-Siculink and simscape code for generating data. 
+# 1-DOF
+Simulink and simscape code for generating data. 
 
 1. run_experiments_v2.m
     * Code runs and creates 100 CSV files in one of the following folders
